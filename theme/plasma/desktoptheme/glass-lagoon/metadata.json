@@ -1,0 +1,11 @@
+{
+  "KPlugin": {
+    "Id": "glass-lagoon",
+    "Name": "Glass Lagoon",
+    "Description": "Breeze + rounded glass task frames",
+    "Authors": [{"Name": "3L0_"}],
+    "License": "GPL-2.0+",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

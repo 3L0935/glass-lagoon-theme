@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "46246017+3L0935@users.noreply.github.com",
+                "Name": "3L0_"
+            }
+        ],
+        "Category": "",
+        "Description": "Glass Lagoon: dark indigo synthwave with cyan and violet neon accents",
+        "Id": "org.glasslagoon.theme",
+        "License": "GPL-3.0-or-later",
+        "Name": "Glass Lagoon",
+        "Version": "1.0.0",
+        "Website": "https://github.com/3L0935/glass-lagoon-theme"
+    }
+}

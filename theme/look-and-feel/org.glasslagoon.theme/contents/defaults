@@ -1,0 +1,20 @@
+[kdeglobals][General]
+ColorScheme=GlassLagoon
+AccentColor=70,181,231
+font=Inter,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+fixed=JetBrainsMono Nerd Font,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+menuFont=Inter,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+toolBarFont=Inter,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+
+[kdeglobals][KDE]
+widgetStyle=kvantum
+
+[plasmarc][Theme]
+name=glass-lagoon
+
+[kwinrc][org.kde.kdecoration2]
+BorderSize=None
+BorderSizeAuto=false
+library=org.kde.darkly
+theme=Darkly
